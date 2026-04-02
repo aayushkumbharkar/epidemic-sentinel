@@ -190,10 +190,10 @@ where:
 
 | Member | Role |
 |--------|------|
-| [Your Name] | Full-Stack Developer & ML Engineer |
-| [Member 2] | Data Engineer & Analysis |
-| [Member 3] | UI/UX & Visualization |
-| [Member 4] | Research & Documentation |
+| Aayush Kumbharkar | Full-Stack Developer & ML Engineer |
+| Aayush Kumbharkar | Data Engineer & Analysis |
+| Aayush Kumbharkar | UI/UX & Visualization |
+| Aayush Kumbharkar | Research & Documentation |
 
 ---
 
