@@ -1,0 +1,11 @@
+flask==3.1.0
+flask-cors==5.0.1
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.6.1
+tensorflow==2.16.2
+prophet==1.1.6
+shap==0.46.0
+requests==2.32.3
+plotly==5.24.1
+gunicorn==23.0.0
